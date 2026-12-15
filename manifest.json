@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Meet Close Guard",
+  "version": "1.0",
+  "description": "Asks for confirmation before closing a Google Meet tab during a call.",
+  "content_scripts": [
+    {
+      "matches": ["https://meet.google.com/*"],
+      "js": ["guard.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
